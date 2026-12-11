@@ -1,0 +1,219 @@
+              Every natural number counts rook placements:
+                      an answer to Lewis and Won
+                        Haobo Ma                                    Wenlin Zhang
+               ChronoAI Pte Ltd, Singapore                  National University of Singapore;
+                                                             ChronoAI Pte Ltd, Singapore
+
+                                         11 December 2026
+
+                                              Abstract
+         The existence part of Lewis and Won’s Question 4.2 in Non-attacking rook placements on
+      crossword grids (arXiv:2609.03081v1, Section 4.2, p. 22) has an affirmative answer: every
+      positive integer r is the number of complete non-attacking rook placements of a square
+      crossword grid. A connected five-column construction with 6r − 5 white cells fits in a
+      square of side max(5, 2r − 1); choosing one central rook enumerates all placements. A
+      separate example realizes zero. For r ≥ 1, the fractional placement polytope is an (r − 1)-
+      simplex. For each integer m ≥ 0, nonnegative integer fillings with word sum m have unique
+      decompositions into multisets of m complete placements and number m+r−1  r−1  .
+
+
+1    The question and the result
+Which integers can count complete rook placements on a crossword grid? Lewis and Won ask
+this question in [1, Question 4.2], and observe that placing two grids in opposite diagonal blocks
+multiplies their counts. The construction below realizes every positive count directly, without
+factoring it, and gives an explicit list of all placements on each constructed grid.
+    We use the conventions of [1, Section 2, p. 3]. A square crossword grid is a set W of white
+cells in an N × N array; all other cells are black. An across word is a maximal nonempty
+contiguous run of white cells in a row, and a down word is such a run in a column. A complete
+rook placement is a subset of W meeting every across word and every down word exactly once.
+Write RP(W ) for the set of complete rook placements. Words of length one are allowed, with
+no symmetry or minimum word length required. Coordinates are zero-based and written (row,
+column).
+Theorem 1. For every integer r ≥ 0, there is a square crossword grid W with | RP(W )| = r.
+If r ≥ 1, the side length can be chosen to be N = max(5, 2r − 1).
+    This answers the existence part of Question 4.2. Its second part asks for a characterization
+of all grids with a specified count; the theorem provides a family realizing each count. The
+permutation-grid restrictions in Conjecture 3.10 and Question 3.11 of [1] describe a different class
+of grids. Li gives an earlier counterexample to the congruence restriction in Conjecture 3.10 [2,
+Theorem 1.1], and studies sparse average counts in [3, Theorems 1.1–1.2]. Those results concern
+different parts of Lewis and Won’s questions.
+
+
+2    Construction and proof
+Proof of Theorem 1. First let r ≥ 1 and set N = max(5, 2r − 1). For 0 ≤ i < r − 1, define
+                                                    (3, 4),     i even,
+                                                    (
+                                     (si , ti ) =
+                                                    (1, 0),     i odd.
+
+                                                        1
+Make precisely the following cells white:
+
+                    Wr = {(a, 2) : 0 ≤ a ≤ 2r − 2}
+                                 r−2                                                               (1)
+                                       {(2i, si ), (2i + 1, si ), (2i + 2, si ), (2i + 1, ti )}.
+                                 [
+                             ∪
+                                 i=0
+
+For r = 1 the union over i is empty. Every displayed row is smaller than N , and every displayed
+column lies between 0 and 4, so all these cells belong to the square.
+    Every occupied row is one across word. Indeed, each odd row 2i + 1 has columns 2, si , ti ,
+a contiguous interval of length three. Each even row 2j contains column 2 and, when they
+exist, the columns sj−1 and sj . Consecutive sides are opposite, so these columns also form an
+interval. Denote the across words in even rows by Aj (0 ≤ j < r), and those in odd rows by Bi
+(0 ≤ i < r − 1).
+    The down words are precisely
+
+                                 C = {(a, 2) : 0 ≤ a ≤ 2r − 2},
+                                 Si = {(2i, si ), (2i + 1, si ), (2i + 2, si )},
+                                 Ti = {(2i + 1, ti )}           (0 ≤ i < r − 1).
+
+To check maximality, blocks on the same side have indices differing by at least two. Their
+three-cell runs are separated by a black cell in the intervening odd row, whose block is on the
+opposite side. The tips in columns 0 and 4 have black cells immediately above and below them.
+Column 2 is the single uninterrupted central run. There are consequently 2r − 1 words in each
+direction.
+    As in [1, Section 2], form the bipartite word-intersection graph: the vertices are the across
+and down words, and each white cell is the edge joining its two words. A complete placement
+is exactly a perfect matching, since the requirement of one cell in each word means that each
+vertex is incident with exactly one selected edge.
+    Each Ti is a singleton down word. Thus (2i + 1, ti ) is forced in every placement, matching
+Ti to Bi and excluding every other cell in Bi . Delete these matched pairs. The remaining graph
+has across vertices A0 , . . . , Ar−1 , down vertices C, S0 , . . . , Sr−2 , and exactly the edges
+
+                     Aj C    (0 ≤ j < r),             Ai Si , Ai+1 Si      (0 ≤ i < r − 1).        (2)
+
+In any perfect matching, C must be matched to one Ak , where 0 ≤ k < r. If k > 0, then A0
+must match S0 , because C is already used. Inductively, if 0 < i < k, the vertex Ai cannot use C
+or the already used Si−1 , so it must use Si . Hence the matching contains Ai Si for every i < k.
+From the other end, if k < r − 1, then Ar−1 must use Sr−2 . Descending induction forces Ai+1 Si
+for every i ≥ k: at each step C and the next side word are already used. These arguments also
+apply when either index range is empty.
+    Conversely, for each k the indicated edges form a perfect matching. They cover A0 , . . . , Ak−1
+from above, Ak via C, and Ak+1 , . . . , Ar−1 from below; each side vertex Si is used once. Restor-
+ing the forced tips gives the placement
+
+                            Rk = {(2k, 2)} ∪ {(2i + 1, ti ) : 0 ≤ i < r − 1}
+                                       ∪ {(2i, si ) : 0 ≤ i < k}                                   (3)
+                                       ∪ {(2i + 2, si ) : k ≤ i < r − 1}.
+
+The placements Rk are distinct, since their central rooks have different rows, and the forcing
+argument exhausts all placements. Thus | RP(Wr )| = r. When r = 1, W1 is the single white
+cell (0, 2) in a 5 × 5 square, with its unique placement.
+
+
+                                                           2
+    For r = 0, use the 3 × 3 grid with white cells
+                                          W0 = {(0, 1), (0, 2), (1, 0), (2, 0)}.
+Its first two cells are singleton down words in the same across word. A complete placement
+would have to contain both cells, violating the across-word requirement. Hence RP(W0 ) is
+empty.
+
+
+3    Rectangular grids and fractional placements
+The construction also gives a family for the non-square setting of [1, Question 4.5, p. 23].
+Corollary 2. For r ≥ 1, the white cells Wr form an edge-connected set of 6r − 5 cells in a
+(2r − 1) × 5 rectangle, with exactly r complete placements. Adding one all-black row gives a
+non-square 2r × 5 grid with the same count.
+Proof. The central column contributes 2r − 1 cells, and the r − 1 blocks in (1) contribute four
+further cells each; these added sets are disjoint. Every block meets the central column along an
+edge, so the white set is edge-connected. Removing outer all-black rows or columns, or adjoining
+such rows or columns, preserves every maximal white run and hence every placement. The
+assertion follows from the proof of Theorem 1; 2r ̸= 5 makes the padded grid non-square.
+    Following [1, Section 4.5, Question 4.4, p. 23], a fractional rook placement assigns a real
+weight in [0, 1] to each white cell so that the weights in each word sum to one. Let Pr be the
+set of fractional placements on Wr , and let 1R denote the function equal to one on R and zero
+elsewhere.
+Corollary 3. For every r ≥ 1, restriction to the central even-row cells is an affine bijection
+                       Pr −→ ∆r−1 = {(x0 , . . . , xr−1 ) ∈ Rr≥0 : x0 + · · · + xr−1 = 1}.
+Thus Pr has dimension r − 1, with vertices 1R0 , . . . , 1Rr−1 .
+Proof. Each singleton tip Ti has weight one. Every other cell in its across word Bi consequently
+has weight zero. Write xj for the weight at (2j, 2), and write ui , vi for the weights at (2i, si ), (2i+
+2, si ), respectively. The remaining word equations are
+       r−1
+             xj = 1,        u i + vi = 1         (0 ≤ i < r − 1),            xj + vj−1 + uj = 1   (0 ≤ j < r),
+       X
+
+       j=0
+
+where v−1 = ur−1 = 0. Starting from x0 +u0 = 1 and using the side-word equations successively
+gives the unique solution
+                                    i                       r−1
+                             vi =                    ui =                    (0 ≤ i < r − 1).                    (4)
+                                    X                       X
+                                          xj ,                      xj
+                                    j=0                     j=i+1
+
+Conversely, every x ∈ ∆r−1 gives weights in [0, 1] by these formulas, together with the forced
+ones and zeros. Substitution verifies every word equation. This is the inverse affine map. The
+vertices x = ek give exactly the placements Rk in (3), proving the dimension and vertex claims.
+For r = 1, there are no side equations and x0 = 1, so both sets are points.
+Corollary 4. Fix integers r ≥ 1 and m ≥ 0. The nonnegative integer fillings of Wr whose
+weights in every across and down word sum to m number
+                                                        m+r−1
+                                                                         !
+                                                              .
+                                                         r−1
+                                                       Pr−1
+Every such filling is uniquely of the form               k=0 ak 1Rk , where the nonnegative integers ak satisfy
+  k ak = m.
+P
+
+
+                                                              3
+Proof. For m > 0, divide by m and apply Corollary 3. Multiplying back shows that the
+central weights ak determine every cell by (4), with forced tips now equal to m. These weights
+are integers whenever the ak are integers, and the formulas agree with k ak 1Rk . Its central
+                                                                         P
+
+weights recover each ak , so the expression is unique. The weak compositions of m into r parts
+are counted by placing r −1 separators among m identical objects, giving the displayed binomial
+coefficient. When m = 0, nonnegativity and the word sums force every cell to be zero; the same
+formula gives one filling. The formula also includes r = 1.
+
+
+4    Verification and an example
+For r = 3, the white pattern of (1) is
+
+                  # # . . #              Forced tips: (1, 4), (3, 0).
+                  # # . . .              Central rook: (0, 2), (2, 2), or (4, 2).
+                  # . . . #              Corresponding side pairs:
+                  . . . # #              {(2, 3), (4, 1)}, {(0, 3), (4, 1)},
+                  # . . # #              {(0, 3), (2, 1)}.
+
+Here a dot denotes a white cell and # a black cell.
+The Lean sources CrosswordRookCountsDefs.lean and CrosswordRookCounts.lean give the
+definitions and the formal counterpart of the argument. Within D5.S3.Combinatorics, the
+namespace CrosswordRookCounts gives the following coverage. Equation (1) is identified by
+white_iff_pattern. Validity of (3) for k < r is proved by candidate_is_placement. For
+r > 0, exhaustion is proved by placement_eq_candidate, and distinctness by
+candidate_injective. The zero example is proved by zero_rook_count. The declaration
+result proves the universal existence statement of Theorem 1; its positive branch uses the
+explicit side length specified by gridSize.
+    The accompanying verify.rs extracts maximal white runs from the cell coordinates and
+counts perfect matchings by exhaustive branching with forced-edge propagation for 1 ≤ r ≤
+120. It also checks the zero witness and the corollaries over the exact finite ranges specified
+in the README. The pinned Lean declarations cover Theorem 1 and its explicit bijection;
+Corollaries 2–4 have the written proofs above.
+
+
+References
+[1] Joel Brewster Lewis and Robert Won, Non-attacking rook placements on crossword grids,
+    arXiv:2609.03081v1 (2 September 2026), Sections 2 and 4.2, especially Question 4.2, p. 22.
+    https://arxiv.org/abs/2609.03081v1.
+
+[2] Alex Chengyu Li, A permutation grid with 155 rook placements, version 1.2 (18 September
+    2026), Theorem 1.1 and Lemma 3.1. https://doi.org/10.5281/zenodo.22837932.
+
+[3] Alex Chengyu Li, Uniform sparse asymptotics for crossword rook placements (6 September
+    2026), Theorems 1.1–1.2. https://doi.org/10.5281/zenodo.22554171.
+
+Copyright © 2026 Haobo Ma and Wenlin Zhang. Licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+
+
+
+
+                                               4
+

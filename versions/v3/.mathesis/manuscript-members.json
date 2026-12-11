@@ -1,0 +1,10 @@
+{
+  "archive_bytes": 319292,
+  "archive_sha256": "b1b51c19d56a5c2314962e4a05eeabd03857abf5379c1e21d88b75d688354f69",
+  "format": null,
+  "gap": "complete source package contains an empty or binary member",
+  "members": {},
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "unavailable",
+  "version": 3
+}

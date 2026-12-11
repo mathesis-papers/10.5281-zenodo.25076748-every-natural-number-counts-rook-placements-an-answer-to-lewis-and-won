@@ -1,0 +1,15 @@
+{
+  "id": "lewis-won-crossword-rook-counts",
+  "revision": 3,
+  "problem_ids": ["lewis-won-crossword-rook-counts"],
+  "topic": "Lewis and Won's crossword rook-count existence question, with a connected rectangular construction and exact fractional and integer placement classifications.",
+  "title": "Every natural number counts rook placements: an answer to Lewis and Won",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "The existence part of Lewis and Won's Question 4.2 in Non-attacking rook placements on crossword grids (arXiv:2609.03081v1, Section 4.2, p. 22) has an affirmative answer: every positive integer r is the number of complete non-attacking rook placements of a square crossword grid. A connected five-column construction with 6r-5 white cells fits in a square of side max(5,2r-1); choosing one central rook enumerates all placements. A separate example realizes zero. For r>=1, the fractional placement polytope is an (r-1)-simplex. For each integer m>=0, nonnegative integer fillings with word sum m have unique decompositions into multisets of m complete placements and number binom(m+r-1,r-1).",
+  "summary": "An explicit connected five-column grid realizes every positive complete placement count; its fractional placements form a simplex, and integer word-sum fillings have a unique multiset decomposition and an exact binomial count. Singleton words are allowed; a separate square grid realizes zero.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S3/Combinatorics/CrosswordRookCounts.lean"
+}

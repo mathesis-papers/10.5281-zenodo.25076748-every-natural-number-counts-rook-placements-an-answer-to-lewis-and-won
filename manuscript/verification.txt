@@ -1,0 +1,6 @@
+PASS: maximal-run extraction and exact perfect-matching enumeration for 1 <= r <= 120.
+PASS: all 7260 indexed placements equal the complete enumerated placement sets.
+PASS: zero-count witness and empty, single-cell, full-2x2 controls.
+PASS: 6r-5 white cells, edge connectedness, across lengths <= 3 and rectangle bounds for 1 <= r <= 120.
+PASS: all 3002 integer fillings for 1 <= r <= 8, 0 <= m <= 5 agree with word-sum enumeration, prefix sums and unique placement multiplicities.
+Arithmetic: exact integers. Universal ordinary counts: written proof and pinned Lean declarations. Corollaries: written proofs.

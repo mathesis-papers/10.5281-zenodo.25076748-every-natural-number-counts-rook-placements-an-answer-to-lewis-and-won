@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "bytes": 14125,
+      "path": "note.tex",
+      "sha256": "58b688023162c394a2fd6acc97c3a3576f52990551a840fec6b4704ba7a1533c"
+    },
+    {
+      "bytes": 315409,
+      "path": "note.pdf",
+      "sha256": "25328aeb3255ab347a925223bba9b1c3e34696d9bae2ea1df589d0e5395aa3bf"
+    },
+    {
+      "bytes": 1787,
+      "path": "metadata.json",
+      "sha256": "951567dc5400852cbcd921ad6dab7582905e9b7c9e705b5d5e2b5e07b85798a1"
+    },
+    {
+      "bytes": 8798,
+      "path": "verify.rs",
+      "sha256": "19606389cd46a10058d9570a255782a0d8cbeb4b55b68fc4953ddfd3a8ee215c"
+    },
+    {
+      "bytes": 610,
+      "path": "verification.txt",
+      "sha256": "78707252ddb0e9e8cf280604d37b3676e26ab0a0ad23fdfaf679e41c908842e4"
+    },
+    {
+      "bytes": 3319,
+      "path": "README.md",
+      "sha256": "114eec98cf34223cc1d7b7db17f3d66da77707b2e0a57957d16e462cb8d74ede"
+    }
+  ]
+}

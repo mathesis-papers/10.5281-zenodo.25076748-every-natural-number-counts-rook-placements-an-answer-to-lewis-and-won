@@ -1,0 +1,40 @@
+{
+  "generated_paths": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CONTRIBUTING.md",
+    "LICENSES/CC-BY-4.0.txt",
+    "README.md",
+    "formalization/nodes.json",
+    "manuscript/README.md",
+    "manuscript/checksums.json",
+    "manuscript/metadata.json",
+    "manuscript/note.pdf",
+    "manuscript/note.tex",
+    "manuscript/verification.txt",
+    "manuscript/verify.rs",
+    "paper.json",
+    "paper.pdf",
+    "source.archive"
+  ],
+  "generator_version": "0.1.0",
+  "sha256": {
+    "CHANGELOG.md": "3f6b5c863cc746361b1d8326a51427265e9886dde658abaa11db8079cb2e64b1",
+    "CITATION.cff": "586933d3632fe678244cc6100766d21e6acff3f77bc3c68f44e619324862937e",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
+    "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "README.md": "facb13b087f971edf7a1287e85e0023fc4604f08045cb38fe7cb8358bf9020cb",
+    "formalization/nodes.json": "dd67a8715b4605c0f4c9b1143757d53c8fb8072b8fcc2af6a89948c92d20d10f",
+    "manuscript/README.md": "114eec98cf34223cc1d7b7db17f3d66da77707b2e0a57957d16e462cb8d74ede",
+    "manuscript/checksums.json": "6fb8e43965954a0229264e3c65bd3ee4052d4f379f360091670783f378cd99c2",
+    "manuscript/metadata.json": "951567dc5400852cbcd921ad6dab7582905e9b7c9e705b5d5e2b5e07b85798a1",
+    "manuscript/note.pdf": "25328aeb3255ab347a925223bba9b1c3e34696d9bae2ea1df589d0e5395aa3bf",
+    "manuscript/note.tex": "58b688023162c394a2fd6acc97c3a3576f52990551a840fec6b4704ba7a1533c",
+    "manuscript/verification.txt": "78707252ddb0e9e8cf280604d37b3676e26ab0a0ad23fdfaf679e41c908842e4",
+    "manuscript/verify.rs": "19606389cd46a10058d9570a255782a0d8cbeb4b55b68fc4953ddfd3a8ee215c",
+    "paper.json": "1068772e3b2769f08cdc19d90027d3637a2acd150fec6bf753df5bb6a1aeeab4",
+    "paper.pdf": "25328aeb3255ab347a925223bba9b1c3e34696d9bae2ea1df589d0e5395aa3bf",
+    "source.archive": "b1b51c19d56a5c2314962e4a05eeabd03857abf5379c1e21d88b75d688354f69"
+  },
+  "snapshot_identity": "0699ca879fac5f7f8259237a7563fa38df4b384fd75596bb1f972c0ae8902949"
+}
