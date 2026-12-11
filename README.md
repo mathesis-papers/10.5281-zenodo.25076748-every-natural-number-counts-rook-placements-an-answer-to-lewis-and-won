@@ -5,13 +5,15 @@
 The existence part of Lewis and Won's Question 4.2 in Non-attacking rook placements on crossword grids (arXiv:2609.03081v1, Section 4.2, p. 22) has an affirmative answer: every positive integer r is the number of complete non-attacking rook placements of a square crossword grid. A connected five-column construction with 6r-5 white cells fits in a square of side max(5,2r-1); choosing one central rook enumerates all placements. A separate example realizes zero. For r>=1, the fractional placement polytope is an (r-1)-simplex. For each integer m>=0, nonnegative integer fillings with word sum m have unique decompositions into multisets of m complete placements and number binom(m+r-1,r-1).
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25076749](https://doi.org/10.5281/zenodo.25076749)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25076748](https://doi.org/10.5281/zenodo.25076748)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [lewis-won-crossword-rook-counts](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lewis-won-crossword-rook-counts?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Every natural number counts rook placements: an answer to Lewis and Won. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/lewis-won-crossword-rook-counts?version=3
+Haobo Ma, Wenlin Zhang (2026). Every natural number counts rook placements: an answer to Lewis and Won. Mathesis, version 3. https://doi.org/10.5281/zenodo.25076749
 
 ## Statement progress
 
